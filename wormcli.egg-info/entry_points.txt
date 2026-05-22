@@ -1,0 +1,2 @@
+[console_scripts]
+wormcli = wormcli.cli:main
